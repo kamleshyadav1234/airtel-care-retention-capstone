@@ -1,0 +1,26 @@
+# Core data manipulation
+pandas
+numpy
+
+# Scientific computing & statistics
+scipy
+
+# Machine learning
+scikit-learn
+imbalanced-learn
+
+# Analytics / query engine
+duckdb
+
+# Visualization
+matplotlib
+seaborn
+
+# Web app / dashboard
+streamlit
+
+# HTTP requests
+requests
+
+# Testing
+pytest

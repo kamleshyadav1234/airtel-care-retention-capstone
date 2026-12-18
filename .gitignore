@@ -3,3 +3,5 @@ data/care.db
 __pycache__/
 .pytest_cache/
 .venv/
+venv/
+env/
